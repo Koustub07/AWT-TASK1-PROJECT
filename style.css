@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6fb;
+    color: #202b45;
+    padding: 35px 20px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 30px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(30, 50, 90, 0.07);
+}
+
+h1 {
+    text-align: center;
+    color: #243b64;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #8a93a6;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 17px 0 8px;
+    color: #394761;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e0e5ef;
+    border-radius: 8px;
+    background: #fafbfe;
+    font-size: 14px;
+    color: #293650;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #647fbd;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(100,127,189,0.1);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    background: #304d80;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #223b68;
+    transform: translateY(-1px);
+}
+
+.table-container {
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+h2 {
+    color: #243b64;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #304d80;
+    color: white;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 13px;
+}
+
+tr:hover {
+    background: #f7f8fc;
+}
+
+.delete-btn {
+    width: auto;
+    margin: 0;
+    padding: 8px 13px;
+    background: #fff0f0;
+    color: #d64545;
+    border: 1px solid #f5d1d1;
+    border-radius: 6px;
+}
+
+.delete-btn:hover {
+    background: #d64545;
+    color: white;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    table {
+        min-width: 800px;
+    }
+}

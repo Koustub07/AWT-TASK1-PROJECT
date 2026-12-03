@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Registration</h1>
+        <p class="subtitle">Register your details below</p>
+
+        <form id="studentForm">
+
+            <label>Student Name</label>
+            <input type="text" id="name" required>
+
+            <label>Roll Number</label>
+            <input type="text" id="roll" required>
+
+            <label>Email ID</label>
+            <input type="email" id="email" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile"
+                   pattern="[0-9]{10}"
+                   maxlength="10" required>
+
+            <label>Department</label>
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>MECH</option>
+                <option>CIVIL</option>
+            </select>
+
+            <label>Year of Study</label>
+            <select id="year" required>
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <label>Date of Birth</label>
+            <input type="date" id="dob" required>
+
+            <button type="submit">Register Student</button>
+
+        </form>
+    </div>
+
+    <div class="table-container">
+        <h2>Registered Students</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Roll Number</th>
+                    <th>Email ID</th>
+                    <th>Department</th>
+                    <th>Year of Study</th>
+                    <th>Date of Birth</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
