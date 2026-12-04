@@ -1,4 +1,3 @@
-
 const form = document.getElementById("studentForm");
 const studentList = document.getElementById("studentList");
 
