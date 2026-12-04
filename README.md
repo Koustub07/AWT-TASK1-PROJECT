@@ -71,3 +71,4 @@ git pull origin main
 
 ## Conclusion
 The Student Registration Web Application was successfully developed using HTML, CSS and JavaScript. Git and GitHub were used to track changes, maintain version history and manage the project repository.
+this is the registration process
