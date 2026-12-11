@@ -79,3 +79,4 @@ function displayStudents() {
         studentList.appendChild(row);
     });
 }
+// Registration validation feature updated.
